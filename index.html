@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Copilot - Privacy Policy</title>
+  <style>
+    body { max-width: 720px; margin: 40px auto; padding: 0 20px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #1a1a1a; line-height: 1.7; }
+    h1 { font-size: 28px; margin-bottom: 4px; }
+    h2 { font-size: 20px; margin-top: 32px; }
+    .updated { color: #6b7280; font-size: 14px; margin-bottom: 32px; }
+    ul { padding-left: 24px; }
+    li { margin-bottom: 6px; }
+    a { color: #2563eb; }
+  </style>
+</head>
+<body>
+  <h1>Job Copilot - Privacy Policy</h1>
+  <p class="updated">Last updated: April 23, 2026</p>
+
+  <h2>Overview</h2>
+  <p>Job Copilot is a Chrome extension that helps you fill out job applications. We are committed to protecting your privacy. This policy explains what data we collect, how we use it, and how we keep it safe.</p>
+
+  <h2>Data We Collect</h2>
+  <p><strong>Google account info:</strong> When you sign in, we receive your name, email address, and Google account ID from Google OAuth. This is used solely for authentication.</p>
+  <p><strong>Resume data:</strong> When you upload a resume, it is sent to our server for parsing. The parsed profile (name, contact info, work history, education, skills) is returned to the extension and stored locally in your browser. We do not store your resume or parsed profile on our servers.</p>
+  <p><strong>Application questions:</strong> When you use the AI fill feature, the custom questions from the job application and the job description are sent to our server to generate answers. These are not stored after the response is returned.</p>
+
+  <h2>Data Storage</h2>
+  <p>All of your personal data (profile, notes, corrections, preferences) is stored locally in your browser using <code>chrome.storage.local</code>. Our backend server is stateless and does not maintain a database of user information.</p>
+
+  <h2>Third-Party Services</h2>
+  <ul>
+    <li><strong>Google OAuth:</strong> Used for sign-in. Subject to <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
+    <li><strong>Anthropic (Claude AI):</strong> Application questions and your profile summary are sent to Anthropic's API to generate answers. Subject to <a href="https://www.anthropic.com/privacy">Anthropic's Privacy Policy</a>. We do not send your raw resume to Anthropic for answer generation, only a structured summary.</li>
+    <li><strong>Sentry:</strong> We may collect anonymous error reports to improve the extension. No personally identifiable information is included.</li>
+  </ul>
+
+  <h2>Data We Do NOT Collect</h2>
+  <ul>
+    <li>We do not store your resume on our servers</li>
+    <li>We do not store your profile or personal information on our servers</li>
+    <li>We do not track your browsing history</li>
+    <li>We do not sell or share your data with third parties for advertising</li>
+    <li>We do not use your data for model training</li>
+  </ul>
+
+  <h2>Permissions</h2>
+  <p>The extension requests the following browser permissions:</p>
+  <ul>
+    <li><strong>storage:</strong> To save your profile and settings locally in your browser</li>
+    <li><strong>activeTab:</strong> To read and fill form fields on job application pages</li>
+    <li><strong>identity:</strong> To authenticate with Google sign-in</li>
+    <li><strong>debugger:</strong> To interact with certain dropdown components (React Select) that block standard input</li>
+    <li><strong>scripting:</strong> To inject form-filling scripts on supported ATS pages</li>
+  </ul>
+  <p>The extension only runs on job application pages: Greenhouse (boards.greenhouse.io), Lever (jobs.lever.co), and Workday (*.myworkdayjobs.com).</p>
+
+  <h2>Data Deletion</h2>
+  <p>You can delete all your data at any time by signing out of the extension, which clears all locally stored data. You can also uninstall the extension, which removes all stored data from your browser.</p>
+
+  <h2>Changes to This Policy</h2>
+  <p>We may update this policy from time to time. Changes will be reflected on this page with an updated date.</p>
+
+  <h2>Contact</h2>
+  <p>If you have questions about this privacy policy, contact us at <a href="mailto:bradwhitlock6@gmail.com">bradwhitlock6@gmail.com</a>.</p>
+</body>
+</html>
